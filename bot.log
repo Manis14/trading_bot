@@ -1,0 +1,170 @@
+2026-02-01 13:35:14 | INFO | bot.client | Binance Futures Testnet client initialized
+2026-02-01 13:35:14 | INFO | bot.orders | Received order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2026-02-01 13:35:14 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-01 13:35:15 | ERROR | bot.client | Binance API error | status=401 | code=-2015 | message=Invalid API-key, IP, or permissions for action
+2026-02-01 13:35:15 | ERROR | bot.orders | Order placement failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-01 13:35:15 | ERROR | __main__ | CLI execution failed
+Traceback (most recent call last):
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\cli.py", line 63, in main
+    response = order_service.place_order(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\orders.py", line 54, in place_order
+    response = self.client.place_order(
+        symbol=symbol,
+    ...<3 lines>...
+        price=price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\client.py", line 63, in place_order
+    response = self.client.futures_create_order(**order_payload)
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 7867, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 143, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 106, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 115, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-01 13:39:10 | INFO | bot.client | Binance Futures Testnet client initialized
+2026-02-01 13:39:10 | INFO | bot.orders | Received order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2026-02-01 13:39:10 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-01 13:39:11 | ERROR | bot.client | Binance API error | status=401 | code=-2015 | message=Invalid API-key, IP, or permissions for action
+2026-02-01 13:39:11 | ERROR | bot.orders | Order placement failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-01 13:39:11 | ERROR | __main__ | CLI execution failed
+Traceback (most recent call last):
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\cli.py", line 63, in main
+    response = order_service.place_order(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\orders.py", line 54, in place_order
+    response = self.client.place_order(
+        symbol=symbol,
+    ...<3 lines>...
+        price=price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\client.py", line 63, in place_order
+    response = self.client.futures_create_order(**order_payload)
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 7867, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 143, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 106, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 115, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-01 13:44:16 | INFO | bot.client | Binance Futures Testnet client initialized
+2026-02-01 13:44:16 | INFO | bot.orders | Received order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2026-02-01 13:44:16 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-01 13:44:16 | ERROR | bot.client | Binance API error | status=401 | code=-2015 | message=Invalid API-key, IP, or permissions for action
+2026-02-01 13:44:16 | ERROR | bot.orders | Order placement failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-01 13:44:16 | ERROR | __main__ | CLI execution failed
+Traceback (most recent call last):
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\cli.py", line 63, in main
+    response = order_service.place_order(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\orders.py", line 54, in place_order
+    response = self.client.place_order(
+        symbol=symbol,
+    ...<3 lines>...
+        price=price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\client.py", line 63, in place_order
+    response = self.client.futures_create_order(**order_payload)
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 7867, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 143, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 106, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 115, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-01 13:45:47 | INFO | bot.client | Binance Futures Testnet client initialized
+2026-02-01 13:45:47 | INFO | bot.orders | Received order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2026-02-01 13:45:47 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-01 13:45:47 | ERROR | bot.client | Binance API error | status=401 | code=-2015 | message=Invalid API-key, IP, or permissions for action
+2026-02-01 13:45:47 | ERROR | bot.orders | Order placement failed: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-01 13:45:47 | ERROR | __main__ | CLI execution failed
+Traceback (most recent call last):
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\cli.py", line 63, in main
+    response = order_service.place_order(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\orders.py", line 54, in place_order
+    response = self.client.place_order(
+        symbol=symbol,
+    ...<3 lines>...
+        price=price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\client.py", line 63, in place_order
+    response = self.client.futures_create_order(**order_payload)
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 7867, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 143, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 106, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 115, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-02-01 13:48:24 | INFO | bot.client | Binance Futures Testnet client initialized
+2026-02-01 13:48:24 | INFO | bot.orders | Received order request | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2026-02-01 13:48:24 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.001}
+2026-02-01 13:48:25 | ERROR | bot.client | Binance API error | status=400 | code=-4164 | message=Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-01 13:48:25 | ERROR | bot.orders | Order placement failed: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-01 13:48:25 | ERROR | __main__ | CLI execution failed
+Traceback (most recent call last):
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\cli.py", line 63, in main
+    response = order_service.place_order(
+        symbol=args.symbol,
+    ...<3 lines>...
+        price=args.price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\orders.py", line 54, in place_order
+    response = self.client.place_order(
+        symbol=symbol,
+    ...<3 lines>...
+        price=price,
+    )
+  File "C:\Users\samar\Python\GenAI\Projects\trading_bot\bot\client.py", line 63, in place_order
+    response = self.client.futures_create_order(**order_payload)
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 7867, in futures_create_order
+    return self._request_futures_api("post", "order", True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 143, in _request_futures_api
+    return self._request(method, uri, signed, force_params, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 106, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\samar\Python\GenAI\.venv\Lib\site-packages\binance\client.py", line 115, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-4164): Order's notional must be no smaller than 100 (unless you choose reduce only).
+2026-02-01 13:49:09 | INFO | bot.client | Binance Futures Testnet client initialized
+2026-02-01 13:49:09 | INFO | bot.orders | Received order request | symbol=BTCUSDT side=BUY type=LIMIT qty=0.003 price=43000.0
+2026-02-01 13:49:09 | INFO | bot.client | Placing order: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'LIMIT', 'quantity': 0.003, 'price': 43000.0, 'timeInForce': 'GTC'}
+2026-02-01 13:49:10 | INFO | bot.client | Order successful: {'orderId': 12066901345, 'symbol': 'BTCUSDT', 'status': 'NEW', 'clientOrderId': 'x-Cb7ytekJ87e874bcdbeb814fa4c9a6', 'price': '43000.00', 'avgPrice': '0.00', 'origQty': '0.003', 'executedQty': '0.000', 'cumQty': '0.000', 'cumQuote': '0.00000', 'timeInForce': 'GTC', 'type': 'LIMIT', 'reduceOnly': False, 'closePosition': False, 'side': 'BUY', 'positionSide': 'BOTH', 'stopPrice': '0.00', 'workingType': 'CONTRACT_PRICE', 'priceProtect': False, 'origType': 'LIMIT', 'priceMatch': 'NONE', 'selfTradePreventionMode': 'EXPIRE_MAKER', 'goodTillDate': 0, 'updateTime': 1769933950986}
+2026-02-01 13:49:10 | INFO | bot.orders | Order placed successfully | orderId=12066901345 status=NEW
